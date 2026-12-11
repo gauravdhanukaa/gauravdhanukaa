@@ -1,6 +1,6 @@
 # Hi, I'm Gaurav Dhanuka 👋
 
-Aspiring Data Scientist | Data Science & AI, IIT Roorkee
+Aspiring Data Scientist | Data Science & AI, IIT Roorkee | 📍 Kolkata
 
 I turn data into insights and build machine learning models. Open to entry-level data science and AI roles.
 
@@ -10,14 +10,15 @@ I turn data into insights and build machine learning models. Open to entry-level
 - **Focus:** Machine Learning, AI, model training
 
 ## 🚀 Projects
-Currently building (coming soon):
+| Project | Description |
+| [Airtel Care & Retention Desk](https://github.com/gauravdhanukaa/airtel-care-capstone) | Capstone project on customer care and retention (Python). |
+| [Netflix TV Show Clustering](https://github.com/gauravdhanukaa/Netflix-Clustering) | Unsupervised ML clustering of Netflix shows (Jupyter Notebook). |
+
+## Projects Currently building (coming soon):
 - 📊 Sales data analysis and dashboard
 - 🤖 Machine learning prediction model
 - 🧠 AI/NLP mini project
-- 💻 Build & evaluate Churn model and grounded assistant
-  
-## 🎓 Education
-Data Science & AI, IIT Roorkee (in progress)
+
 
 ## 📫 Contact
 - LinkedIn: [www.linkedin.com/in/gaurav-dhanuka]
